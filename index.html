@@ -78,42 +78,42 @@ const WHATSAPP="5522981296994";
   A numeração segue a ordem dos produtos na lista abaixo.
 */
 const products=[
-{id:"combo-familia",name:"Combo Família",cat:"Combos",price:99.90,emoji:"🍔",image:"fotos/01.jpeg",desc:"4 X-Calabresa ou 4 X-Bacon + batata frita + Coca-Cola 1,5 L.",featured:true},
-{id:"combo-solo",name:"Combo Solo",cat:"Combos",price:35.90,emoji:"🍔",image:"fotos/02.jpeg",desc:"1 X-Tudo + 1 Guaraná + 1 batata frita.",featured:true},
-{id:"combo-love",name:"Combo Love",cat:"Combos",price:67.90,emoji:"❤️",image:"fotos/03.jpeg",desc:"2 X-Tudo + 2 batatas fritas + 1 Coca-Cola 1,5 L.",featured:true},
-{id:"x-simples",name:"X-Simples",cat:"Hambúrgueres",price:17,emoji:"🍔",image:"fotos/04.jpeg",desc:"Pão, bife, presunto, queijo e salada."},
-{id:"x-salada",name:"X-Salada",cat:"Hambúrgueres",price:17,emoji:"🥬",image:"fotos/05.jpeg",desc:"Pão, bife, presunto, queijo, alface e tomate."},
-{id:"x-especial",name:"X-Especial",cat:"Hambúrgueres",price:20,emoji:"🍔",image:"fotos/06.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate e batata palha.",featured:true},
-{id:"x-egg",name:"X-Egg",cat:"Hambúrgueres",price:21,emoji:"🍳",image:"fotos/07.jpeg",desc:"Pão, bife, presunto, queijo, ovo, alface, batata e tomate."},
-{id:"x-bacon",name:"X-Bacon",cat:"Hambúrgueres",price:23,emoji:"🥓",image:"fotos/08.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate, bacon e batata palha.",featured:true},
-{id:"x-calabresa",name:"X-Calabresa",cat:"Hambúrgueres",price:23,emoji:"🍔",image:"fotos/09.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate, calabresa e batata palha."},
-{id:"x-tudo",name:"X-Tudo",cat:"Hambúrgueres",price:26,emoji:"🍔",image:"fotos/10.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate, bacon, ovo, milho e batata.",featured:true},
-{id:"x-mineiro",name:"X-Mineiro",cat:"Hambúrgueres",price:31,emoji:"🍔",image:"fotos/11.jpeg",desc:"Pão, 2 bifes, presunto, queijo, bacon, 2 ovos, alface, tomate, milho e batata palha."},
-{id:"x-mineirao",name:"X-Mineirão",cat:"Hambúrgueres",price:37,emoji:"🍔",image:"fotos/12.jpeg",desc:"Pão, 3 bifes, presunto, queijo, cheddar, catupiry, bacon, 3 ovos, milho e batata palha."},
-{id:"batata-recheada",name:"Batata Média Recheada",cat:"Batatas",price:29.90,emoji:"🥔",image:"fotos/13.jpeg",desc:"Batata recheada com queijo, catupiry, cheddar, bacon, calabresa e frango desfiado.",featured:true},
-{id:"hot-simples",name:"Cachorro-quente Simples",cat:"Cachorro-quente",price:13,emoji:"🌭",image:"fotos/14.jpeg",desc:"Pão, salsicha, batata palha, milho, ervilha, passas, queijo ralado e ovo de codorna."},
-{id:"hot-duplo",name:"Cachorro-quente Duplo",cat:"Cachorro-quente",price:15,emoji:"🌭",image:"fotos/15.jpeg",desc:"Pão, 2 salsichas, batata palha, milho, ervilha, passas, queijo ralado e ovo de codorna."},
-{id:"espetinho-alcatra",name:"Espetinho de Alcatra",cat:"Espetinhos",price:15,emoji:"🍢",image:"fotos/16.jpeg",desc:"Espetinho de alcatra."},
-{id:"espetinho-frango",name:"Espetinho de Frango",cat:"Espetinhos",price:13,emoji:"🍢",image:"fotos/17.jpeg",desc:"Espetinho de frango."},
-{id:"espetinho-salsichao",name:"Espetinho de Salsichão",cat:"Espetinhos",price:10,emoji:"🍢",image:"fotos/18.jpeg",desc:"Espetinho de salsichão."},
-{id:"agua-gas",name:"Água com gás",cat:"Bebidas",price:4,emoji:"💧",image:"fotos/19.jpeg",desc:"Água mineral com gás."},
-{id:"agua-sem-gas",name:"Água sem gás",cat:"Bebidas",price:3,emoji:"💧",image:"fotos/20.jpeg",desc:"Água mineral sem gás."},
-{id:"coca-lata",name:"Coca-Cola lata",cat:"Bebidas",price:7,emoji:"🥤",image:"fotos/21.jpeg",desc:"Lata de Coca-Cola."},
-{id:"guarana-lata",name:"Guaraná lata",cat:"Bebidas",price:7,emoji:"🥤",image:"fotos/22.jpeg",desc:"Lata de Guaraná."},
-{id:"fanta-lata",name:"Fanta lata",cat:"Bebidas",price:7,emoji:"🥤",image:"fotos/23.jpeg",desc:"Lata de Fanta."},
-{id:"del-valle-290",name:"Del Valle 290 ml",cat:"Bebidas",price:7,emoji:"🧃",image:"fotos/24.jpeg",desc:"Suco Del Valle 290 ml."},
-{id:"del-valle-15",name:"Del Valle 1,5 L",cat:"Bebidas",price:11,emoji:"🧃",image:"fotos/25.jpeg",desc:"Del Valle 1,5 litro."},
-{id:"refri-15",name:"Refrigerante 1,5 L",cat:"Bebidas",price:12,emoji:"🥤",image:"fotos/26.jpeg",desc:"Refrigerante 1,5 litro. Informe o sabor nas observações."},
-{id:"guarana-15",name:"Guaraná 1,5 L",cat:"Bebidas",price:11,emoji:"🥤",image:"fotos/27.jpeg",desc:"Guaraná 1,5 litro."},
-{id:"fanta-15",name:"Fanta 1,5 L",cat:"Bebidas",price:11,emoji:"🥤",image:"fotos/28.jpeg",desc:"Fanta 1,5 litro."},
-{id:"h2oh",name:"H2OH!",cat:"Bebidas",price:8.50,emoji:"🍋",image:"fotos/29.jpeg",desc:"H2OH!."},
-{id:"limonade",name:"Limonade",cat:"Bebidas",price:8.50,emoji:"🍋",image:"fotos/30.jpeg",desc:"Limonade."}
+{id:"combo-familia",name:"Combo Família",cat:"Combos",price:99.90,emoji:"🍔",image:"Fotos/01.jpeg",desc:"4 X-Calabresa ou 4 X-Bacon + batata frita + Coca-Cola 1,5 L.",featured:true},
+{id:"combo-solo",name:"Combo Solo",cat:"Combos",price:35.90,emoji:"🍔",image:"Fotos/02.jpeg",desc:"1 X-Tudo + 1 Guaraná + 1 batata frita.",featured:true},
+{id:"combo-love",name:"Combo Love",cat:"Combos",price:67.90,emoji:"❤️",image:"Fotos/03.jpeg",desc:"2 X-Tudo + 2 batatas fritas + 1 Coca-Cola 1,5 L.",featured:true},
+{id:"x-simples",name:"X-Simples",cat:"Hambúrgueres",price:17,emoji:"🍔",image:"Fotos/04.jpeg",desc:"Pão, bife, presunto, queijo e salada."},
+{id:"x-salada",name:"X-Salada",cat:"Hambúrgueres",price:17,emoji:"🥬",image:"Fotos/05.jpeg",desc:"Pão, bife, presunto, queijo, alface e tomate."},
+{id:"x-especial",name:"X-Especial",cat:"Hambúrgueres",price:20,emoji:"🍔",image:"Fotos/06.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate e batata palha.",featured:true},
+{id:"x-egg",name:"X-Egg",cat:"Hambúrgueres",price:21,emoji:"🍳",image:"Fotos/07.jpeg",desc:"Pão, bife, presunto, queijo, ovo, alface, batata e tomate."},
+{id:"x-bacon",name:"X-Bacon",cat:"Hambúrgueres",price:23,emoji:"🥓",image:"Fotos/08.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate, bacon e batata palha.",featured:true},
+{id:"x-calabresa",name:"X-Calabresa",cat:"Hambúrgueres",price:23,emoji:"🍔",image:"Fotos/09.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate, calabresa e batata palha."},
+{id:"x-tudo",name:"X-Tudo",cat:"Hambúrgueres",price:26,emoji:"🍔",image:"Fotos/10.jpeg",desc:"Pão, bife, presunto, queijo, alface, tomate, bacon, ovo, milho e batata.",featured:true},
+{id:"x-mineiro",name:"X-Mineiro",cat:"Hambúrgueres",price:31,emoji:"🍔",image:"Fotos/11.jpeg",desc:"Pão, 2 bifes, presunto, queijo, bacon, 2 ovos, alface, tomate, milho e batata palha."},
+{id:"x-mineirao",name:"X-Mineirão",cat:"Hambúrgueres",price:37,emoji:"🍔",image:"Fotos/12.jpeg",desc:"Pão, 3 bifes, presunto, queijo, cheddar, catupiry, bacon, 3 ovos, milho e batata palha."},
+{id:"batata-recheada",name:"Batata Média Recheada",cat:"Batatas",price:29.90,emoji:"🥔",image:"Fotos/13.jpeg",desc:"Batata recheada com queijo, catupiry, cheddar, bacon, calabresa e frango desfiado.",featured:true},
+{id:"hot-simples",name:"Cachorro-quente Simples",cat:"Cachorro-quente",price:13,emoji:"🌭",image:"Fotos/14.jpeg",desc:"Pão, salsicha, batata palha, milho, ervilha, passas, queijo ralado e ovo de codorna."},
+{id:"hot-duplo",name:"Cachorro-quente Duplo",cat:"Cachorro-quente",price:15,emoji:"🌭",image:"Fotos/15.jpeg",desc:"Pão, 2 salsichas, batata palha, milho, ervilha, passas, queijo ralado e ovo de codorna."},
+{id:"espetinho-alcatra",name:"Espetinho de Alcatra",cat:"Espetinhos",price:15,emoji:"🍢",image:"Fotos/16.jpeg",desc:"Espetinho de alcatra."},
+{id:"espetinho-frango",name:"Espetinho de Frango",cat:"Espetinhos",price:13,emoji:"🍢",image:"Fotos/17.jpeg",desc:"Espetinho de frango."},
+{id:"espetinho-salsichao",name:"Espetinho de Salsichão",cat:"Espetinhos",price:10,emoji:"🍢",image:"Fotos/18.jpeg",desc:"Espetinho de salsichão."},
+{id:"agua-gas",name:"Água com gás",cat:"Bebidas",price:4,emoji:"💧",image:"Fotos/19.jpeg",desc:"Água mineral com gás."},
+{id:"agua-sem-gas",name:"Água sem gás",cat:"Bebidas",price:3,emoji:"💧",image:"Fotos/20.jpeg",desc:"Água mineral sem gás."},
+{id:"coca-lata",name:"Coca-Cola lata",cat:"Bebidas",price:7,emoji:"🥤",image:"Fotos/21.jpeg",desc:"Lata de Coca-Cola."},
+{id:"guarana-lata",name:"Guaraná lata",cat:"Bebidas",price:7,emoji:"🥤",image:"Fotos/22.jpeg",desc:"Lata de Guaraná."},
+{id:"fanta-lata",name:"Fanta lata",cat:"Bebidas",price:7,emoji:"🥤",image:"Fotos/23.jpeg",desc:"Lata de Fanta."},
+{id:"del-valle-290",name:"Del Valle 290 ml",cat:"Bebidas",price:7,emoji:"🧃",image:"Fotos/24.jpeg",desc:"Suco Del Valle 290 ml."},
+{id:"del-valle-15",name:"Del Valle 1,5 L",cat:"Bebidas",price:11,emoji:"🧃",image:"Fotos/25.jpeg",desc:"Del Valle 1,5 litro."},
+{id:"refri-15",name:"Refrigerante 1,5 L",cat:"Bebidas",price:12,emoji:"🥤",image:"Fotos/26.jpeg",desc:"Refrigerante 1,5 litro. Informe o sabor nas observações."},
+{id:"guarana-15",name:"Guaraná 1,5 L",cat:"Bebidas",price:11,emoji:"🥤",image:"Fotos/27.jpeg",desc:"Guaraná 1,5 litro."},
+{id:"fanta-15",name:"Fanta 1,5 L",cat:"Bebidas",price:11,emoji:"🥤",image:"Fotos/28.jpeg",desc:"Fanta 1,5 litro."},
+{id:"h2oh",name:"H2OH!",cat:"Bebidas",price:8.50,emoji:"🍋",image:"Fotos/29.jpeg",desc:"H2OH!."},
+{id:"limonade",name:"Limonade",cat:"Bebidas",price:8.50,emoji:"🍋",image:"Fotos/30.jpeg",desc:"Limonade."}
 ];
 const categories=["Destaques","Combos","Hambúrgueres","Batatas","Cachorro-quente","Espetinhos","Bebidas"];
 let active="Destaques",cart={};
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 function photo(p){
-  return `<div class="photo"><img src="Fotos/${p.image}" alt="${p.name}" loading="lazy"
+  return `<div class="photo"><img src="${p.image}" alt="${p.name}" loading="lazy"
     onerror="this.style.display='none';this.parentElement.innerHTML='<span class=\\'fallback\\'>${p.emoji}</span>'"></div>`;
 }
 function renderCats(){document.getElementById("cats").innerHTML=categories.map(c=>`<button class="${active===c?'active':''}" onclick="active='${c}';render()">${c}</button>`).join("")}
