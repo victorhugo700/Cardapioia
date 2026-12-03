@@ -113,7 +113,7 @@ const categories=["Destaques","Combos","Hambúrgueres","Batatas","Cachorro-quent
 let active="Destaques",cart={};
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 function photo(p){
-  return `<div class="photo"><img src="${p.image}" alt="${p.name}" loading="lazy"
+  return `<div class="photo"><img src="Fotos/${p.image}" alt="${p.name}" loading="lazy"
     onerror="this.style.display='none';this.parentElement.innerHTML='<span class=\\'fallback\\'>${p.emoji}</span>'"></div>`;
 }
 function renderCats(){document.getElementById("cats").innerHTML=categories.map(c=>`<button class="${active===c?'active':''}" onclick="active='${c}';render()">${c}</button>`).join("")}
